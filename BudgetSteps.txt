@@ -1,0 +1,24 @@
+Program Start
+Declare Variables
+    int monthlyRent is $625 - This is the amount the TA will be spending on rent.
+    int internetBill is $27 - The expected amount for the internet bill
+    int groceryBill is $250 - The expected amount to be spent on groceries
+    int monthlyFun is $150 - The monthly disposable income the TA can use
+    int hourWage = $10 - How much the TA will make per hour
+Calculations 
+    Declare the int moneyPerMonth as all of the bills added together.(monthlyRent + internetBill + groceryBill + monthlyFun)
+    To find the hours of work needed per month, take (moneyPerMonth / hourWage)
+    To find the number of hours needed to work per week take (hoursPerWeek / 4 )
+    To find how much is needed for an additional $100, take the (hoursPerWeek + 10)
+Outputs
+    Print to console - "Your hourly wage is" + hourWage
+    Print to console - all of the bills that are owed by the TA
+    Print - "The amount of money yoyu need to make this month is..."
+    Print - "The amount of hours you need to work..."
+    Print - "For an additional $100 in savings, you need to work..."
+
+Project1Info
+1. No references were needed other than the rubric.
+2. I didn't add any special or additional features.
+3. No issues. 
+4. The hardest part for this project was figuring out how to get all of the information into the compiler correctly, but I think my code turned out well. It was confusing, but not impossible.
